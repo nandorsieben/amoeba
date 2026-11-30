@@ -61,7 +61,7 @@ bin/go-moku_solver DEPTH CASE_MS TARGET_PLIES [NODE_LIMIT] [OPTIONS]
 
 ## Playable file
 
-The [play_go-moku.html browser game](https://nandorsieben.github.io/amoeba/play_go-moku.html)
+The [browser game](https://nandorsieben.github.io/amoeba/play_go-moku.html)
 lets you play as White. The [HTML source](play_go-moku.html) contains an opening
 book and a WebAssembly build of the endgame solver.
 
