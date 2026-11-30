@@ -61,9 +61,9 @@ bin/go-moku_solver DEPTH CASE_MS TARGET_PLIES [NODE_LIMIT] [OPTIONS]
 
 ## Playable file
 
-The standalone file [play_go-moku.html](play_go-moku.html) lets you play
-as White. It contains an opening book and a WebAssembly build of the
-endgame solver.
+The [play_go-moku.html browser game](https://nandorsieben.github.io/amoeba/play_go-moku.html)
+lets you play as White. The [HTML source](play_go-moku.html) contains an opening
+book and a WebAssembly build of the endgame solver.
 
 ### Opening database
 
@@ -125,6 +125,4 @@ New Search Techniques.” In the original 1993 paper, the authors reported
 that Black can force a win on a 15×15 board in both freestyle and
 exact-five Go-Moku. [1993 AAAI Fall Symposium paper, Technical Report FS-93-02, pp. 1–9](https://cdn.aaai.org/Symposia/Fall/1993/FS-93-02/FS93-02-001.pdf)
 
-The journal version appeared in *Computational Intelligence* 12(1),
-pp. 7–23, 1996. [DOI 10.1111/j.1467-8640.1996.tb00250.x](https://doi.org/10.1111/j.1467-8640.1996.tb00250.x)
-
+The journal version appeared in *Computational Intelligence* 12(1), pp. 7–23, 1996. [DOI 10.1111/j.1467-8640.1996.tb00250.x](https://doi.org/10.1111/j.1467-8640.1996.tb00250.x)
