@@ -127,6 +127,6 @@ exact-five Go-Moku. [1993 AAAI Fall Symposium paper, Technical Report FS-93-02, 
 
 The journal version appeared in *Computational Intelligence* 12(1), pp. 7–23, 1996. [DOI 10.1111/j.1467-8640.1996.tb00250.x](https://doi.org/10.1111/j.1467-8640.1996.tb00250.x)
 
-## 
+## Acknowledgement
 
 ChatGPT was used to develop these files. I thank OpenAI for providing complimentary access to ChatGPT through the “ChatGPT for Academic Researchers” program.
