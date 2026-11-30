@@ -1,0 +1,2 @@
+# amoeba
+Freestyle go-moku
